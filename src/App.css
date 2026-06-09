@@ -185,6 +185,20 @@ input[type='number']:focus,
   margin-top: 2px;
 }
 
+.emphasis {
+  border-left: 4px solid var(--warn-line);
+  background: var(--warn-bg);
+  border-radius: 0 10px 10px 0;
+  padding: 12px 16px;
+  margin: 0 0 20px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.emphasis strong {
+  color: #8a4b08;
+}
+
 /* --- Checklist ----------------------------------------------------------- */
 .doc-group {
   margin: 0 0 22px;

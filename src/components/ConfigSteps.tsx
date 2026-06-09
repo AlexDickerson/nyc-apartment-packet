@@ -91,9 +91,9 @@ export function ThresholdStep({ situation, update }: StepProps) {
     <div className="step">
       <h2>The 40x rule (for your awareness)</h2>
       <p className="step-hint">
-        Many NYC landlords look for an applicant annual income around <strong>40x</strong> the
-        monthly rent, or a guarantor around <strong>80x</strong>. This is a common norm, not a law,
-        and this version won’t decide for you — you choose below.
+        Most NYC landlords look for an applicant annual income around <strong>40x</strong> the
+        monthly rent, or a guarantor around <strong>80x</strong>. It isn’t a law, and this version
+        won’t decide for you — but in practice it’s applied consistently.
       </p>
 
       {rent > 0 ? (
@@ -110,6 +110,13 @@ export function ThresholdStep({ situation, update }: StepProps) {
       ) : (
         <p className="step-hint">Enter a monthly rent on the first step to see the thresholds.</p>
       )}
+
+      <div className="emphasis" role="note">
+        <strong>If your income falls short of {rent > 0 ? `${fmt(applicantIncome)}/yr` : '40x the rent'}, expect to need a guarantor.</strong>{' '}
+        It isn’t a legal requirement, but landlords and brokers apply it so consistently that
+        under-threshold applicants are almost always asked for one (or for extra months’ rent
+        up front). If you’re close or below, plan on the guarantor path below.
+      </div>
 
       <fieldset className="choices">
         <legend>Do you plan to use a guarantor?</legend>
